@@ -14,7 +14,7 @@
     "@streetproof/db": "workspace:*",
     "@streetproof/domain": "workspace:*",
     "@streetproof/media": "workspace:*",
-    "grammy": "^1.46.0",
+    "grammy": "^1.48.0",
     "ogg-opus-decoder": "^1.7.5",
     "tsx": "^4.23.15"
   },
