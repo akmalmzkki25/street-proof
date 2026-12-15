@@ -14,14 +14,14 @@
     "@streetproof/db": "workspace:*",
     "@streetproof/domain": "workspace:*",
     "@streetproof/media": "workspace:*",
-    "grammy": "^1.46.0",
+    "grammy": "^1.48.0",
     "ogg-opus-decoder": "^1.7.5",
     "tsx": "^4.23.15"
   },
   "devDependencies": {
     "@types/node": "^22",
     "drizzle-orm": "^0.45.4",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3",
     "vitest": "^3.2.0"
   }
